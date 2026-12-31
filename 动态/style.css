@@ -1,0 +1,30 @@
+function setup() {
+  createCanvas(380, 570);
+  noLoop();
+}
+
+function draw() {
+  background(245);
+  let spacing = 42;    // 命名变量：间距
+  let sizeRect = 28;
+  let sizeCircle = 22;
+
+  // 循环：横向排列方块（秩序）
+  for (let x = 30; x < width - 30; x += spacing) {
+    fill(60, 70, 90);
+    rect(x, 60, sizeRect, sizeRect);
+
+    fill(180, 80, 70);
+    circle(x + 12, 140, sizeCircle);
+
+    stroke(40);
+    line(x, 220, x, 280);
+  }
+
+  // 右下角大几何组合
+  noFill();
+  stroke(30);
+  rect(160, 340, 180, 140);
+  fill(40, 60, 80);
+  circle(270, 410, 70);
+}
